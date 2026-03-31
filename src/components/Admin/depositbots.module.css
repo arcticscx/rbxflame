@@ -1,0 +1,650 @@
+.container {
+  padding: 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.gameTabs {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+  border-bottom: 2px solid #2a2d38;
+  padding-bottom: 0;
+}
+
+.gameTab {
+  background: transparent;
+  border: none;
+  color: #7e8495;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 12px 24px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: 'Montserrat', sans-serif;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -2px;
+  position: relative;
+}
+
+.gameTab:hover {
+  color: #fff;
+}
+
+.gameTabActive {
+  color: #ff8c32 !important;
+  border-bottom-color: #ff8c32;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.titleSection h1 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #fff;
+  margin: 0 0 8px 0;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #888;
+  margin: 0;
+}
+
+.addButton {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #ff8c32;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.addButton:hover {
+  background: #ff9d4d;
+}
+
+.botsGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.tableHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.tableHeader p {
+  background: #1f2229;
+  border: 1px solid #2a2d38;
+  height: 32px;
+  line-height: 30px;
+  padding: 0 16px;
+  border-radius: 6px;
+  color: #7e8495;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 0;
+}
+
+.botCard {
+  height: 60px;
+  background: #1f2229;
+  border: 1px solid #2a2d38;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: #c0c3cc;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.botCard:hover {
+  background: #23262e;
+  border-color: #34373e;
+}
+
+.botInfo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 0 0 180px;
+}
+
+.botAvatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 4px;
+}
+
+.botName {
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+  margin: 0;
+}
+
+.botId {
+  font-size: 14px;
+  color: #7e8495;
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  flex: 0 0 100px;
+}
+
+.botStats {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 0 0 240px;
+}
+
+.stat {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+}
+
+.statLabel {
+  color: #7e8495;
+  font-weight: 500;
+}
+
+.statValue {
+  color: #fff;
+  font-weight: 600;
+}
+
+.statusBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.statusOnline {
+  background: rgba(5, 180, 39, 0.15);
+  color: #05b427;
+}
+
+.statusOffline {
+  background: rgba(231, 76, 60, 0.15);
+  color: #e74c3c;
+}
+
+.botActions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: auto;
+}
+
+.btnAction {
+  background: unset;
+  border: unset;
+  padding: 0;
+  color: #7e8495;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: 'Montserrat', sans-serif;
+  white-space: nowrap;
+}
+
+.btnAction:hover {
+  color: #ff8c32;
+}
+
+.btnDanger {
+  background: unset;
+  border: unset;
+  padding: 0;
+  color: #e74c3c;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: 'Montserrat', sans-serif;
+  white-space: nowrap;
+}
+
+.btnDanger:hover {
+  color: #ec6555;
+}
+
+.btnToggle {
+  background: unset;
+  border: unset;
+  padding: 0;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: 'Montserrat', sans-serif;
+  white-space: nowrap;
+}
+
+.btnDisabled {
+  color: #05b427;
+}
+
+.btnDisabled:hover {
+  color: #06c82b;
+}
+
+.btnEnabled {
+  color: #e74c3c;
+}
+
+.btnEnabled:hover {
+  color: #ec6555;
+}
+
+.emptyState {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 60px 20px;
+  color: #888;
+}
+
+.emptyState p {
+  font-size: 16px;
+  margin: 0 0 20px 0;
+}
+
+/* Modal Styles */
+.modalBackdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  backdrop-filter: blur(4px);
+}
+
+.modal {
+  background: #1f2229;
+  border: 1px solid #2a2e38;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 500px;
+  max-height: 90vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.modalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  border-bottom: 1px solid #2a2e38;
+}
+
+.modalHeader h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #fff;
+  margin: 0;
+}
+
+.closeBtn {
+  background: none;
+  border: none;
+  color: #888;
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.closeBtn:hover {
+  background: #2a2e38;
+  color: #fff;
+}
+
+.modalBody {
+  padding: 24px;
+  overflow-y: auto;
+}
+
+.helpText {
+  font-size: 14px;
+  color: #888;
+  margin: 0 0 16px 0;
+  line-height: 1.5;
+}
+
+.cookieInput {
+  width: 100%;
+  padding: 12px;
+  background: #191c25;
+  border: 1px solid #2a2e38;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 13px;
+  font-family: monospace;
+  resize: vertical;
+  transition: all 0.2s;
+}
+
+.inputGroup {
+  margin-bottom: 20px;
+}
+
+.inputLabel {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 8px;
+}
+
+.textInput {
+  width: 100%;
+  padding: 12px;
+  background: #191c25;
+  border: 1px solid #2a2e38;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 13px;
+  font-family: 'Montserrat', sans-serif;
+  transition: all 0.2s;
+}
+
+.textInput::placeholder {
+  color: #555;
+}
+
+.currentServerInfo {
+  margin-top: 16px;
+  padding: 12px;
+  background: #191c25;
+  border: 1px solid #2a2e38;
+  border-radius: 6px;
+}
+
+.infoLabel {
+  font-size: 12px;
+  font-weight: 600;
+  color: #7e8495;
+  margin: 0 0 6px 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.currentUrl {
+  font-size: 13px;
+  color: #fff;
+  margin: 0;
+  font-family: monospace;
+  word-break: break-all;
+}
+
+.modalFooter {
+  display: flex;
+  gap: 12px;
+  padding: 20px 24px;
+  border-top: 1px solid #2a2e38;
+}
+
+.btnPrimary {
+  flex: 1;
+  padding: 12px 24px;
+  background: #ff8c32;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.btnPrimary:hover:not(:disabled) {
+  background: #ff9d4d;
+}
+
+.btnPrimary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btnSecondary {
+  flex: 1;
+  padding: 12px 24px;
+  background: #e74c3c;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.btnSecondary:hover {
+  background: #ec6555;
+}
+
+/* Inventory Modal Styles */
+.inventoryModal {
+  background: #1f2229;
+  border: 1px solid #2a2e38;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 900px;
+  max-height: 90vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.inventoryStats {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 24px;
+  padding: 16px;
+  background: #191c25;
+  border-radius: 8px;
+  flex-wrap: wrap;
+}
+
+.inventoryStat {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.inventoryStat .statLabel {
+  color: #7e8495;
+  font-weight: 500;
+}
+
+.inventoryStat .statValue {
+  color: #ff8c32;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.emptyInventory {
+  text-align: center;
+  padding: 40px;
+  color: #888;
+  font-size: 14px;
+}
+
+.inventoryGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 12px;
+  max-height: 500px;
+  overflow-y: auto;
+  padding: 4px;
+}
+
+.inventoryCard {
+  background: #191c25;
+  border: 1px solid #2a2e38;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+}
+
+.itemImage {
+  width: 100%;
+  height: 100px;
+  object-fit: cover;
+  background: #0f1116;
+  display: block;
+}
+
+.itemImagePlaceholder {
+  width: 100%;
+  height: 100px;
+  background: #0f1116;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #555;
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.itemDetails {
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.itemName {
+  font-weight: 600;
+  color: #fff;
+  font-size: 12px;
+  margin: 0 0 6px 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mutationContainer {
+  min-height: 21px;
+  margin-bottom: 4px;
+  display: flex;
+  align-items: flex-start;
+}
+
+.mutationBadge {
+  display: inline-block;
+  padding: 3px 6px;
+  background: rgba(255, 140, 50, 0.15);
+  color: #ff8c32;
+  border-radius: 3px;
+  font-size: 9px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.itemMeta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  margin-top: auto;
+}
+
+.itemValue {
+  color: #05b427;
+  font-weight: 600;
+}
+
+.itemLocation {
+  color: #7e8495;
+  font-size: 10px;
+}
+
+@media (max-width: 768px) {
+  .botsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .addButton {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .botStats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .modalFooter {
+    flex-direction: column;
+  }
+
+  .inventoryGrid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 12px;
+  }
+
+  .itemImage,
+  .itemImagePlaceholder {
+    height: 120px;
+  }
+
+  .inventoryModal {
+    max-width: 95%;
+  }
+}

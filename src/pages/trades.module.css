@@ -1,0 +1,779 @@
+.tradesContainer {
+  padding: 20px;
+  padding-bottom: 60px;
+  max-width: 1400px;
+  margin: 0 auto;
+  min-height: calc(100vh - 200px);
+}
+
+.topSection {
+  margin-bottom: 24px;
+}
+
+.headerLeft {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.headerLeft h1 {
+  color: #ffffff;
+  font-size: 24px;
+  margin: 0;
+  font-weight: 600;
+}
+
+.headerLeft p {
+  color: #9ca3af;
+  font-size: 14px;
+  margin: 0;
+}
+
+.warningCard {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 18px;
+  background: #1f2229;
+  border: 1px solid #2a2d38;
+  border-left: 3px solid #dc3545;
+  border-radius: 8px;
+  margin-bottom: 24px;
+}
+
+.warningIcon {
+  flex-shrink: 0;
+  color: #dc3545;
+}
+
+.warningCard p {
+  margin: 0;
+  color: #e5e7eb;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  gap: 12px;
+}
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.tabs button {
+  padding: 10px 20px;
+  background: #1f2229;
+  border: 1px solid #2a2d38;
+  border-radius: 8px;
+  color: #b8bcc8;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.tabs button:hover {
+  background: #262b35;
+  border-color: #34373e;
+  color: #ffffff;
+}
+
+.activeTab {
+  background: #de5519 !important;
+  border-color: #de5519 !important;
+  color: #ffffff !important;
+}
+
+.createButton {
+  padding: 10px 24px;
+  background: #05b427;
+  border: none;
+  border-radius: 8px;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s;
+  font-size: 14px;
+  margin-top: 4px;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.createButton:hover {
+  transform: translateY(-2px);
+}
+
+.searchSection {
+  margin-bottom: 24px;
+}
+
+.searchBar {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  max-width: 600px;
+}
+
+.searchInput {
+  flex: 1;
+  padding: 12px 16px;
+  background: #1a1d23;
+  border: 1px solid #2a2d38;
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 14px;
+  font-family: 'Montserrat', sans-serif;
+  transition: border-color 0.2s;
+}
+
+.searchInput:focus {
+  outline: none;
+  border-color: #34373e;
+}
+
+.searchInput::placeholder {
+  color: #6b7280;
+}
+
+.filtersButton {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  background: #1f2229;
+  border: 1px solid #2a2d38;
+  border-radius: 8px;
+  color: #b8bcc8;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: 'Montserrat', sans-serif;
+  white-space: nowrap;
+}
+
+.filtersButton:hover {
+  background: #262b35;
+  border-color: #34373e;
+  color: #ffffff;
+}
+
+.filtersButton svg {
+  width: 16px;
+  height: 16px;
+}
+
+.filterPanel {
+  background: #1a1d23;
+  border: 1px solid #2a2d38;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.filterRow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.filterGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.filterGroup label {
+  color: #9ca3af;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.filterSelect,
+.filterInput {
+  padding: 10px 14px;
+  background: #1f2229;
+  border: 1px solid #2a2d38;
+  border-radius: 6px;
+  color: #ffffff;
+  font-size: 14px;
+  font-family: 'Montserrat', sans-serif;
+  transition: border-color 0.2s;
+}
+
+.filterSelect:focus,
+.filterInput:focus {
+  outline: none;
+  border-color: #34373e;
+}
+
+.filterSelect option {
+  background: #1f2229;
+  color: #ffffff;
+}
+
+.filterInput::placeholder {
+  color: #6b7280;
+}
+
+.filterInput::-webkit-outer-spin-button,
+.filterInput::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.filterInput[type='number'] {
+  -moz-appearance: textfield;
+}
+
+.filterActions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+}
+
+.clearButton,
+.applyButton {
+  padding: 10px 24px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: 'Montserrat', sans-serif;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.clearButton {
+  background: #2a2d38;
+  color: #b8bcc8;
+}
+
+.clearButton:hover {
+  background: #34373e;
+  color: #ffffff;
+}
+
+.applyButton {
+  background: #de5519;
+  color: #ffffff;
+}
+
+.applyButton:hover {
+  background: #ff6b2c;
+  transform: translateY(-1px);
+}
+
+.loading,
+.emptyState {
+  text-align: center;
+  padding: 60px 20px;
+  color: #9ca3af;
+  font-size: 16px;
+}
+
+.emptyHint {
+  color: #6b7280;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.tradesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(550px, 1fr));
+  gap: 20px;
+}
+
+.tradeCard {
+  background: #1a1d23;
+  border: 1px solid #25272e;
+  border-radius: 4px;
+  padding: 20px;
+  transition: all 0.2s;
+}
+
+.tradeHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.tradeUserInfo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+  min-width: 0;
+}
+
+.profilePicture {
+  width: 48px;
+  height: 48px;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #0f1115;
+  flex-shrink: 0;
+}
+
+.profilePicture img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.userDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  flex: 1;
+}
+
+.username {
+  color: #f9fafb;
+  font-weight: 500;
+  font-size: 16px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 150px;
+}
+
+.tradeTime {
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.headerRight {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.statusBadge {
+  padding: 6px 12px;
+  border-radius: 4px;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.tradeParties {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  flex: 1;
+}
+
+.secondParty {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.profilePictureSmall {
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #0f1115;
+  flex-shrink: 0;
+}
+
+.profilePictureSmall img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.tradeSeparator {
+  color: #6b7280;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.detailsButton {
+  padding: 8px 24px;
+  background: #2d3139;
+  border: 1px solid #3f4349;
+  border-radius: 3px;
+  color: #ffffff;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s;
+  font-size: 14px;
+}
+
+.detailsButton:hover {
+  background: #363a42;
+  border-color: #4a4f57;
+}
+
+.tradeBody {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  padding: 0 16px;
+}
+
+.tradeSection {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sectionTitle {
+  color: #e5e7eb;
+  font-size: 16px;
+  font-weight: 500;
+  margin: 0 0 16px 0;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-size: 13px;
+}
+
+.itemsPreview {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  min-height: 160px;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.itemWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: 110px;
+}
+
+.itemName {
+  color: #9ca3af;
+  font-size: 12px;
+  text-align: center;
+  width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  padding: 0 4px;
+}
+
+.itemBox {
+  width: 110px;
+  height: 110px;
+  background: #0f1115;
+  border: 1px solid #1f2227;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  transition: border-color 0.15s;
+  position: relative;
+}
+
+.itemBox:hover {
+  border-color: #2f3339;
+}
+
+.itemBox img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.quantityBadge {
+  position: absolute;
+  bottom: 4px;
+  right: 4px;
+  background: rgba(0, 0, 0, 0.85);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 6px;
+  border-radius: 3px;
+  border: 1px solid #2f3339;
+}
+
+.valueLabel {
+  text-align: center;
+  color: #d1d5db;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.valueAmount {
+  color: #ff8c42;
+  font-weight: 700;
+  font-size: 18px;
+  margin-left: 4px;
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 32px;
+  padding: 20px 0;
+}
+
+.navButton {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1a1d23;
+  border: 1px solid #2a2d38;
+  border-radius: 6px;
+  color: #b8bcc8;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.navButton:hover:not(:disabled) {
+  background: #262b35;
+  border-color: #34373e;
+  color: #ffffff;
+}
+
+.navButton:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.pageButton {
+  min-width: 40px;
+  height: 40px;
+  padding: 0 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1a1d23;
+  border: 1px solid #2a2d38;
+  border-radius: 6px;
+  color: #b8bcc8;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.pageButton:hover {
+  background: #262b35;
+  border-color: #34373e;
+  color: #ffffff;
+}
+
+.pageActive {
+  min-width: 40px;
+  height: 40px;
+  padding: 0 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #d97706;
+  border: 1px solid #d97706;
+  border-radius: 6px;
+  color: #ffffff;
+  cursor: default;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.ellipsis {
+  color: #6b7280;
+  font-size: 14px;
+  padding: 0 4px;
+  user-select: none;
+}
+
+@media (max-width: 768px) {
+  .tradesContainer {
+    padding: 15px;
+    padding-bottom: 40px;
+  }
+
+  .headerLeft h1 {
+    font-size: 20px;
+  }
+
+  .headerLeft p {
+    font-size: 13px;
+  }
+
+  .controls {
+    margin-bottom: 16px;
+  }
+
+  .tabs {
+    width: 100%;
+  }
+
+  .tabs button {
+    flex: 1;
+    min-width: auto;
+    font-size: 13px;
+    padding: 8px 12px;
+  }
+
+  .createButton {
+    width: 100%;
+    margin-top: 12px;
+  }
+
+  .searchSection {
+    margin-bottom: 16px;
+  }
+
+  .searchBar {
+    max-width: 100%;
+    flex-direction: column;
+  }
+
+  .searchInput,
+  .filtersButton {
+    width: 100%;
+  }
+
+  .warningCard {
+    padding: 12px 14px;
+    margin-bottom: 16px;
+  }
+
+  .warningCard p {
+    font-size: 13px;
+  }
+
+  .warningIcon {
+    width: 18px;
+    height: 18px;
+  }
+
+  .tradesGrid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .filterPanel {
+    padding: 16px;
+  }
+
+  .filterRow {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .filterActions {
+    flex-direction: column;
+  }
+
+  .clearButton,
+  .applyButton {
+    width: 100%;
+  }
+
+  .tradeCard {
+    padding: 15px;
+  }
+
+  .tradeHeader {
+    margin-bottom: 16px;
+  }
+
+  .profilePicture {
+    width: 40px;
+    height: 40px;
+  }
+
+  .username {
+    font-size: 15px;
+  }
+
+  .tradeParties {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+  }
+
+  .tradeSeparator {
+    display: none;
+  }
+
+  .statusBadge {
+    font-size: 10px;
+    padding: 4px 8px;
+  }
+
+  .tradeTime {
+    font-size: 12px;
+  }
+
+  .detailsButton {
+    padding: 6px 16px;
+    font-size: 13px;
+  }
+
+  .tradeBody {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 0 8px;
+  }
+
+  .sectionTitle {
+    font-size: 12px;
+    margin-bottom: 12px;
+  }
+
+  .itemsPreview {
+    min-height: 120px;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+
+  .itemWrapper {
+    width: 85px;
+  }
+
+  .itemBox {
+    width: 85px;
+    height: 85px;
+  }
+
+  .itemName {
+    font-size: 11px;
+  }
+
+  .valueLabel {
+    font-size: 14px;
+  }
+
+  .valueAmount {
+    font-size: 16px;
+  }
+}

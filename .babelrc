@@ -1,0 +1,7 @@
+{
+    "presets": ["solid"],
+    "plugins": [
+      "solid-styled/babel",
+      "babel-plugin-styled-components"
+    ]
+}
